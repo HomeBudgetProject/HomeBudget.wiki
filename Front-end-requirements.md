@@ -1,7 +1,3 @@
-Welcome to the HomeBudget wiki! :)
-
-***
-
 ## Front end requirements
 
 1. Install NodeJS from [this](https://nodejs.org/en/)
