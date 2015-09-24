@@ -1,0 +1,1 @@
+HomeBudget is an application for managing your expenses.
