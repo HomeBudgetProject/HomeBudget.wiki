@@ -1,1 +1,1 @@
-HomeBudget is an application for managing your expenses.
+HomeBudget is an open source application for managing your expenses.
